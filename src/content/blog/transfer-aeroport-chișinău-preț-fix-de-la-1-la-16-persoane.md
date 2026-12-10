@@ -69,4 +69,4 @@ Facem transferuri și spre alte orașe – Iași, Odesa, Bălți și altele – 
 
 ## Rămâi câteva zile în Moldova?
 
-Dacă vii pentru prima dată, putem face și excursii de o zi din Chișinău: [Cricova](/destinatii/cricova-orasul-subteran/), [Orheiul Vechi](/destinatii/orheiul-vechi-inima-moldovei/), [Castel Mimi](/destinatii/castel-mimi/) – care e chiar pe drumul de la aeroport – sau un [pelerinaj la mănăstiri](/blog/manastiri-aproape-de-chisinau-10-locuri-de-pelerinaj-la-o-ora-de-drum/).
+Dacă vii pentru prima dată, putem face și excursii de o zi din Chișinău: [Cricova](/destinatii/cricova-orasul-subteran/), [Orheiul Vechi](/destinatii/orheiul-vechi-inima-moldovei/), [Castel Mimi](/destinatii/castel-mimi/) – care e chiar pe drumul de la aeroport – sau un [pelerinaj la mănăstiri](/blog/mănăstiri-aproape-de-chișinău-10-locuri-de-pelerinaj-la-o-oră-de-drum/).
